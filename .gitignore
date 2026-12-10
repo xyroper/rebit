@@ -1,0 +1,22 @@
+# Configuración con claves reales (nunca se sube)
+config/config.php
+
+# Fotos subidas por usuarios (se conserva la carpeta vacía)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Dependencias y datos locales
+vendor/
+node_modules/
+*.log
+.env
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Copias de seguridad de la base de datos
+*.sql.bak
+backups/
